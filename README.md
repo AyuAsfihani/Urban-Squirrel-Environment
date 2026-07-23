@@ -2,16 +2,15 @@
 
 **© 2026 Ayu Asfihani. All rights reserved.** This repository is a portfolio summary shared for
 recruitment and professional-review purposes only. No part of the content or figures below may
-be reproduced, redistributed, or reused without written permission from the author. This project
-was completed as part of a four-person university team (Group W02G06); the summary below
+be reproduced, redistributed, or reused without written permission from the author. The summary below
 focuses on the methodology and results, and the full pipeline credits all contributors.
 
-> 🔒 \\\*\\\*This is a summary-only repository.\\\*\\\* No source code, no data, and no notebook/scripts are
-> published here — see \\\[Access the full pipeline](#access-the-full-pipeline) at the bottom.
+> 🔒 **This is a summary-only repository.** No source code, no data, and no notebook/scripts are
+> published here, see [Access the full pipeline](#access-the-full-pipeline) at the bottom.
 
 ## Summary
 
-!\[Do Environmental Factors Predict Urban Squirrel Behaviour — Analytics Pipeline](environmental\_factors\_poster.png)
+[Do Environmental Factors Predict Urban Squirrel Behaviour — Analytics Pipeline](environmental\_factors\_poster.png)
 
 The poster above covers the full scope: problem/goal, data resource, tools, the 5-stage
 methodology (preprocessing, correlation, clustering, classification, evidence convergence), and
@@ -40,14 +39,11 @@ end with correct leakage controls, and report a negative result transparently ra
 overfitting a narrative to the data, a skill directly relevant to fraud/risk analytics, where a
 false "signal" is often more costly than an honest null.
 
-\---
-
 ## Access the Full Pipeline
 
 The full Jupyter notebook, preprocessing/clustering/modelling scripts, intermediate datasets, and
 complete written report are in a private repository, shared selectively with recruiters and
-hiring teams evaluating me for a Business Analyst / Data Analyst role. **Get in touch and I'll
-grant access**, reach me via the contact details on my LinkedIn/CV.
+hiring teams evaluating me. **Get in touch and I'll grant access**, reach me via the contact details on my LinkedIn/CV.
 
 *Ayu Asfihani · Master of Data Science, University of Melbourne · July 2026*
 
